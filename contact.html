@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Waheguru Industries</title>
+    <meta name="description" content="Contact Waheguru Industries, Bhatapara. Call, WhatsApp, email, send a quote request, or get directions on Google Maps.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html" aria-label="Waheguru Industries, home">
+                <img src="waheguru-monogram.svg" alt="Waheguru Industries logo">
+                <span class="brand-text"><span class="stencil">Waheguru</span><small>INDUSTRIES</small></span>
+            </a>
+            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <nav id="site-nav" aria-label="Main">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a class="btn btn-gold btn-sm header-dir" href="https://www.google.com/maps/place/PW7R%2BMWW+Wahe+guru+industries,+Khokhali,+Chhattisgarh+493118/data=!4m2!3m1!1s0x3a28619cf23d3bff:0xf62e1d179e38f10f" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="wrap">
+                <h1>Contact</h1>
+                <p class="sub">Call, WhatsApp, email, or send an enquiry below.</p>
+            </div>
+        </section>
+
+        <section id="enquiry">
+            <div class="wrap two">
+                <div>
+                    <span class="section-no">01 / Send an enquiry</span>
+                    <h2>Request a quote</h2>
+                    <form id="enquiry-form" style="margin-top:1.4rem;">
+                        <div class="field-row">
+                            <div class="field"><label for="c-name">Your name</label><input type="text" id="c-name" name="name" required minlength="2" maxlength="60" autocomplete="name"></div>
+                            <div class="field"><label for="c-phone">Phone</label><input type="tel" id="c-phone" name="phone" required autocomplete="tel" placeholder="10 digit mobile"></div>
+                        </div>
+                        <div class="field-row">
+                            <div class="field"><label for="c-product">Pulse</label>
+                                <select id="c-product" name="product" required>
+                                <option value="Moong">Moong</option>
+                                <option value="Urad">Urad</option>
+                                <option value="Toor / Arhar">Toor / Arhar</option>
+                                </select></div>
+                            <div class="field"><label for="c-type">Type</label>
+                                <select id="c-type" name="type" required>
+                                <option value="Whole">Whole</option>
+                                <option value="Split">Split</option>
+                                <option value="Polished">Polished</option>
+                                <option value="Unpolished">Unpolished</option>
+                                </select></div>
+                        </div>
+                        <div class="field"><label for="c-brand">Pack brand</label>
+                            <select id="c-brand" name="brand">
+                                <option value="Any pack">Any pack</option>
+                                <option value="Meera Gold">Meera Gold</option>
+                                <option value="AK 56">AK 56</option>
+                                <option value="Hero Honda 2">Hero Honda 2</option>
+                                <option value="Meera">Meera</option>
+                                <option value="Royal Challenge">Royal Challenge</option>
+                                <option value="Shahi Gulab">Shahi Gulab</option>
+                                <option value="Hero Honda Sortex Dal">Hero Honda Sortex Dal</option>
+                            </select></div>
+                        <div class="field-row">
+                            <div class="field"><label for="c-pack">Bag size (kg)</label>
+                                <select id="c-pack" name="pack" required>
+                                    <option value="30">30 kg</option>
+                                    <option value="50" selected>50 kg</option>
+                                </select></div>
+                            <div class="field"><label for="c-bags">Number of bags</label><input type="number" id="c-bags" name="bags" min="1" value="20" required></div>
+                        </div>
+                        <div class="field"><label for="c-note">Note (optional)</label><textarea id="c-note" name="note"></textarea></div>
+                        <div class="btn-row" style="margin-top:0.5rem;">
+                            <button type="submit" class="btn btn-wa">Send on WhatsApp</button>
+                            <button type="button" id="email-btn" class="btn btn-green">Send by Email</button>
+                        </div>
+                        <p id="form-status" class="status" role="status"></p>
+                    </form>
+                </div>
+                <div>
+                    <span class="section-no">02 / Find us</span>
+                    <h2>Waheguru Industries</h2>
+                    <ul class="contact-list">
+                        <li><strong>Call</strong><a href="tel:+919329093284">+91 93290 93284</a></li>
+                        <li><strong>WhatsApp</strong><a href="https://wa.me/919302222885?text=Hello%20Waheguru%20Industries%2C%20I%20would%20like%20to%20enquire%20about%20pulses." target="_blank" rel="noopener">+91 93022 22885</a></li>
+                        <li><strong>Email</strong><a href="mailto:prakashwaheguru123@gmail.com">prakashwaheguru123@gmail.com</a></li>
+                        <li><strong>Address</strong>Bhatapara, Chhattisgarh</li>
+                    </ul>
+                    <div class="btn-row"><a class="btn btn-gold" href="https://www.google.com/maps/place/PW7R%2BMWW+Wahe+guru+industries,+Khokhali,+Chhattisgarh+493118/data=!4m2!3m1!1s0x3a28619cf23d3bff:0xf62e1d179e38f10f" target="_blank" rel="noopener">Get Directions on Google Maps</a></div>
+                    <p class="map-note">Opens Google Maps with navigation to us.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <img class="wordmark" src="waheguru-stencil-cream.svg" alt="Waheguru Industries">
+                    <p>Pulses manufacturer in Bhatapara, Chhattisgarh, since 2004. FSSAI registered.</p>
+                    <p>Also from us: Meera Industries, DiwanJi Warehouse.</p>
+                </div>
+                <div>
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products and order helper</a></li>
+                        <li><a href="about.html">About and our group</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Reach us</h3>
+                    <ul>
+                        <li>Call: <a href="tel:+919329093284">+91 93290 93284</a></li>
+                        <li>WhatsApp: <a href="https://wa.me/919302222885?text=Hello%20Waheguru%20Industries%2C%20I%20would%20like%20to%20enquire%20about%20pulses." target="_blank" rel="noopener">+91 93022 22885</a></li>
+                        <li><a href="mailto:prakashwaheguru123@gmail.com">prakashwaheguru123@gmail.com</a></li>
+                        <li><a href="https://www.google.com/maps/place/PW7R%2BMWW+Wahe+guru+industries,+Khokhali,+Chhattisgarh+493118/data=!4m2!3m1!1s0x3a28619cf23d3bff:0xf62e1d179e38f10f" target="_blank" rel="noopener">Directions on Google Maps</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; <span class="year">2026</span> Waheguru Industries, Bhatapara</div>
+        </div>
+    </footer>
+    <nav class="dock" aria-label="Quick contact">
+        <a class="gold" href="tel:+919329093284">Call</a>
+        <a href="https://wa.me/919302222885?text=Hello%20Waheguru%20Industries%2C%20I%20would%20like%20to%20enquire%20about%20pulses." target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.google.com/maps/place/PW7R%2BMWW+Wahe+guru+industries,+Khokhali,+Chhattisgarh+493118/data=!4m2!3m1!1s0x3a28619cf23d3bff:0xf62e1d179e38f10f" target="_blank" rel="noopener">Directions</a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
